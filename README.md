@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Lakshmipathi C
 
-🚀 Technical Lead | Senior Full Stack Engineer(React, Node, React Native) | AWS Certified Developer | System Design
+🚀 Technical Lead | Senior Full Stack Engineer(React, Node, Python, React Native) | AWS Certified Developer | System Design
 
 ---
 
 ## 🧠 About Me
 
-Technical Lead with 7+ years of experience building scalable full-stack applications using React, Node.js, and AWS. I specialize in system design, real-time architectures, and performance optimization, with hands-on experience handling high-concurrency and multi-tenant systems. I also lead teams, drive technical decisions, and ensure high-quality product delivery end-to-end.
+Lead Engineer with 8+ years of experience building scalable full-stack applications using React, Node.js, and AWS. I specialize in system design, real-time architectures, and performance optimization, with hands-on experience handling high-concurrency and multi-tenant systems. I also lead teams, drive technical decisions, and ensure high-quality product delivery end-to-end.
 
 
 ---
@@ -76,7 +76,7 @@ Scalable architecture for SaaS environments
 
 ## 🛠 Tech Stack
 
-React | Node.js | Express | MongoDB | PostgreSQL |
+React | Node.js | Python | Express | MongoDB | PostgreSQL |
 AWS (Lambda, S3, EC2, SQS) | Firebase | React Native | FeathersJS | FastAPI
 
 ---
